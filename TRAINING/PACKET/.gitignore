@@ -1,0 +1,22 @@
+# Simulation artifacts
+work/
+transcript
+vsim.wlf
+*.log
+*.jou
+*.vcd
+*.fsdb
+*.ucdb
+
+# Editor junk
+*.swp
+*.swo
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.pdf
+*.pptx
